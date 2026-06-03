@@ -58,5 +58,4 @@ This repository contains the experiment notebook and selected main-paper artifac
 
 ### Figure 4. Post-hoc socioeconomic profile heatmap
 
-![Figure 4. Post-hoc socioeconomic profile heatmap](outputs/main_paper/figures/fig_7_cluster_profile_heatmap.png)
-
+![Figure 4. Post-hoc socioeconomic profile heatmap](outputs/main_paper/figures/fig_6_cluster_profile_heatmap.png)
